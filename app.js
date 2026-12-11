@@ -73,7 +73,7 @@ async function personelSayfa() {
   if (!k) return isimSec();
   let gunler;
   const bas = GENEL.bugun;
-  const bit = gunEkle(bas, 27);
+  const bit = gunEkle(bas, 20);
   try {
     gunler = await rpc("benim_gunler", { p_id: k.id, p_token: k.token, p_bas: bas, p_bit: bit });
   } catch (e) {

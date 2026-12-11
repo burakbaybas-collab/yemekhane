@@ -1,4 +1,4 @@
-const SURUM = "yemekhane-v1";
+const SURUM = "yemekhane-v2";
 const DOSYALAR = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {

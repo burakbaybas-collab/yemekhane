@@ -81,3 +81,7 @@ table.tablo{width:100%;border-collapse:collapse;font-size:14px}
 .sekme button.aktif{background:var(--yazi);color:#fff;border-color:var(--yazi)}
 .alt-link{text-align:center;margin-top:24px;font-size:13px;color:var(--gri)}
 @media (max-width:420px){.ozet{grid-template-columns:repeat(2,1fr)}.kisi-liste{columns:1}}
+.satir>.btn{flex:0 0 auto;min-width:0}
+.logo{min-width:0}
+#kurum-adi{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:420px){.logo{font-size:16px}#ust-nav a{padding:6px 8px;font-size:13px}}
